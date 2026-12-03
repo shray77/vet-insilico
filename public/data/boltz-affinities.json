@@ -1,6 +1,6 @@
 {
   "model": "boltz-2",
-  "generated": "2026-11-16T12:44:58Z",
+  "generated": "2026-12-03T02:35:28Z",
   "params": {
     "recycling_steps": 3,
     "sampling_steps": 200,
@@ -33,17 +33,17 @@
       },
       "hypothesis": null,
       "status": "ok",
-      "affinity_pred_value": 0.421875,
-      "affinity_probability_binary": 0.1279296875,
-      "ic50_um_est": 2.641648,
-      "delta_g_kcal_mol": 7.61,
+      "affinity_pred_value": 0.53515625,
+      "affinity_probability_binary": 0.1337890625,
+      "ic50_um_est": 3.428911,
+      "delta_g_kcal_mol": 7.45,
       "confidence": {
-        "confidence_score": 0.7748939990997314,
-        "iptm": 0.7309636473655701,
-        "ligand_iptm": 0.83379065990448,
-        "complex_plddt": 0.7858765721321106
+        "confidence_score": 0.7604349255561829,
+        "iptm": 0.7209752202033997,
+        "ligand_iptm": 0.8397392630577087,
+        "complex_plddt": 0.7702998518943787
       },
-      "runtime_s": 802.4
+      "runtime_s": 451.3
     },
     {
       "drug_id": "drug-109-amantadine",
@@ -64,17 +64,17 @@
       },
       "hypothesis": null,
       "status": "ok",
-      "affinity_pred_value": 1.5,
-      "affinity_probability_binary": 0.08544921875,
-      "ic50_um_est": 31.622777,
-      "delta_g_kcal_mol": 6.14,
+      "affinity_pred_value": 1.4609375,
+      "affinity_probability_binary": 0.0859375,
+      "ic50_um_est": 28.902639,
+      "delta_g_kcal_mol": 6.19,
       "confidence": {
-        "confidence_score": 0.7450299263000488,
-        "iptm": 0.7443282604217529,
-        "ligand_iptm": 0.8584156632423401,
-        "complex_plddt": 0.7452053427696228
+        "confidence_score": 0.7310024499893188,
+        "iptm": 0.7419481873512268,
+        "ligand_iptm": 0.8558671474456787,
+        "complex_plddt": 0.7282660603523254
       },
-      "runtime_s": 768.2
+      "runtime_s": 429.2
     },
     {
       "drug_id": "drug-111-oseltamivir",
@@ -92,17 +92,17 @@
       },
       "hypothesis": null,
       "status": "ok",
-      "affinity_pred_value": -0.296875,
-      "affinity_probability_binary": 0.65234375,
-      "ic50_um_est": 0.504807,
-      "delta_g_kcal_mol": 8.59,
+      "affinity_pred_value": -0.279296875,
+      "affinity_probability_binary": 0.6015625,
+      "ic50_um_est": 0.525658,
+      "delta_g_kcal_mol": 8.56,
       "confidence": {
-        "confidence_score": 0.9319442510604858,
-        "iptm": 0.8764393925666809,
-        "ligand_iptm": 0.8764393925666809,
-        "complex_plddt": 0.9458204507827759
+        "confidence_score": 0.9317170977592468,
+        "iptm": 0.8772217035293579,
+        "ligand_iptm": 0.8772217035293579,
+        "complex_plddt": 0.9453409910202026
       },
-      "runtime_s": 2519.1
+      "runtime_s": 1755.0
     },
     {
       "drug_id": "drug-112-zanamivir",
@@ -120,17 +120,17 @@
       },
       "hypothesis": null,
       "status": "ok",
-      "affinity_pred_value": -1.0234375,
-      "affinity_probability_binary": 0.80078125,
-      "ic50_um_est": 0.094746,
-      "delta_g_kcal_mol": 9.58,
+      "affinity_pred_value": -1.2578125,
+      "affinity_probability_binary": 0.82421875,
+      "ic50_um_est": 0.055232,
+      "delta_g_kcal_mol": 9.9,
       "confidence": {
-        "confidence_score": 0.9459255933761597,
-        "iptm": 0.9050917625427246,
-        "ligand_iptm": 0.9050917625427246,
-        "complex_plddt": 0.9561340808868408
+        "confidence_score": 0.938879668712616,
+        "iptm": 0.8863576650619507,
+        "ligand_iptm": 0.8863576650619507,
+        "complex_plddt": 0.9520102143287659
       },
-      "runtime_s": 2490.3
+      "runtime_s": 1769.5
     },
     {
       "drug_id": "drug-116-remdesivir",
@@ -145,17 +145,17 @@
       "reference": null,
       "hypothesis": "АЧС не имеет терапии; PolX — уникальная репаративная полимераза ASFV (нет гомолога у свиньи), ремдесивир — нуклеозидный аналог. Прямых данных нет — гипотеза для in vitro.",
       "status": "ok",
-      "affinity_pred_value": 0.91796875,
-      "affinity_probability_binary": 0.197265625,
-      "ic50_um_est": 8.278826,
-      "delta_g_kcal_mol": 6.93,
+      "affinity_pred_value": 0.90234375,
+      "affinity_probability_binary": 0.1953125,
+      "ic50_um_est": 7.986266,
+      "delta_g_kcal_mol": 6.95,
       "confidence": {
-        "confidence_score": 0.8140614628791809,
-        "iptm": 0.6255401372909546,
-        "ligand_iptm": 0.6255401372909546,
-        "complex_plddt": 0.8611918091773987
+        "confidence_score": 0.8185616731643677,
+        "iptm": 0.6583657264709473,
+        "ligand_iptm": 0.6583657264709473,
+        "complex_plddt": 0.8586106300354004
       },
-      "runtime_s": 1080.1
+      "runtime_s": 626.6
     },
     {
       "drug_id": "drug-118-favipiravir",
@@ -170,17 +170,17 @@
       "reference": null,
       "hypothesis": "Фавипиравир — синтетический аналог пуриновой нуклеобазы с широким противовирусным профилем РНК-полимераз. Прямых данных по PolX нет — гипотеза.",
       "status": "ok",
-      "affinity_pred_value": 1.75,
-      "affinity_probability_binary": 0.546875,
-      "ic50_um_est": 56.234133,
-      "delta_g_kcal_mol": 5.8,
+      "affinity_pred_value": 1.6953125,
+      "affinity_probability_binary": 0.5625,
+      "ic50_um_est": 49.580682,
+      "delta_g_kcal_mol": 5.87,
       "confidence": {
-        "confidence_score": 0.8987902402877808,
-        "iptm": 0.7210713028907776,
-        "ligand_iptm": 0.7210713028907776,
-        "complex_plddt": 0.9432199597358704
+        "confidence_score": 0.9090976715087891,
+        "iptm": 0.7629393935203552,
+        "ligand_iptm": 0.7629393935203552,
+        "complex_plddt": 0.9456372857093811
       },
-      "runtime_s": 825.9
+      "runtime_s": 452.5
     },
     {
       "drug_id": "drug-018-doxycycline",
@@ -195,17 +195,17 @@
       "reference": null,
       "hypothesis": "Доксициклин — препарат выбора при лептоспирозе (in vivo мишень — рибосома), но связывание с поверхностным LipL32 не изучено. Пара сравнивает реальный ИИ-докинг с упрощённым скорером витрины.",
       "status": "ok",
-      "affinity_pred_value": 0.71875,
-      "affinity_probability_binary": 0.54296875,
-      "ic50_um_est": 5.232991,
-      "delta_g_kcal_mol": 7.2,
+      "affinity_pred_value": 0.7734375,
+      "affinity_probability_binary": 0.53515625,
+      "ic50_um_est": 5.935229,
+      "delta_g_kcal_mol": 7.13,
       "confidence": {
-        "confidence_score": 0.814622700214386,
-        "iptm": 0.7236374020576477,
-        "ligand_iptm": 0.7236374020576477,
-        "complex_plddt": 0.8373689651489258
+        "confidence_score": 0.821648895740509,
+        "iptm": 0.7591003179550171,
+        "ligand_iptm": 0.7591003179550171,
+        "complex_plddt": 0.8372859954833984
       },
-      "runtime_s": 1360.4
+      "runtime_s": 855.2
     }
   ]
 }
